@@ -7,7 +7,7 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_gold/live.livx/play
 #EXTINF:-1 tvg-id="5Live.il" tvg-logo="https://i.imgur.com/0yr3yvd.png" group-title="ישראל",5Live (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_live/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="5Max.il@SD" tvg-logo="https://i.postimg.cc/XNmh01pH/5sport-max-il.png" group-title="ישראל",5Max (1080p)
+#EXTINF:-1 tvg-id="5Max.il" tvg-logo="https://i.postimg.cc/XNmh01pH/5sport-max-il.png" group-title="ישראל",5Max (1080p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_max/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="5Plus.il" tvg-logo="https://i.imgur.com/L3RA9Lv.png" group-title="ישראל",5Plus (1080p)
@@ -28,13 +28,13 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/a_plus/live.livx/playlist.m
 #EXTINF:-1 tvg-id="AngelTV.in@Hebrew" tvg-logo="https://i.imgur.com/qKLEGU7.png" group-title="ישראל",Angel TV Hebrew (720p)
 https://janya-digimix.akamaized.net/vglive-sk-150533/hebrew/ngrp:angelhebrew_all/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ArutzHaKochavim.il@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/he/5/59/%D7%A2%D7%A8%D7%95%D7%A5_%D7%94%D7%9B%D7%95%D7%9B%D7%91%D7%99%D7%9D_%D7%9C%D7%95%D7%92%D7%95_2024.png" group-title="ישראל",Arutz HaKochavim
+#EXTINF:-1 tvg-id="stars.il" tvg-logo="https://upload.wikimedia.org/wikipedia/he/5/59/%D7%A2%D7%A8%D7%95%D7%A5_%D7%94%D7%9B%D7%95%D7%9B%D7%91%D7%99%D7%9D_%D7%9C%D7%95%D7%92%D7%95_2024.png" group-title="ישראל",Arutz HaKochavim
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/starz/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="ArutzHaTeva.il@SD" tvg-logo="https://cms.freetv.tv/uploads/teva1_729511e58c.webp" group-title="ישראל",Arutz HaTeva
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/teva_channel/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="ArutzHaYeladim.il" tvg-logo="https://i.imgur.com/n1KusFW.png" group-title="ישראל",Arutz HaYeladim (720p)
+#EXTINF:-1 tvg-id="kids.il" tvg-logo="https://i.imgur.com/n1KusFW.png" group-title="ישראל",Arutz HaYeladim (720p)
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/kids_channel/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="Baby.il" tvg-logo="https://upload.wikimedia.org/wikipedia/he/b/b8/LogoBabyIsrael.png" group-title="ישראל",Baby
@@ -157,7 +157,7 @@ https://kancdn.medonecdn.net/livehls/oil/kancdn-live/live/kan_edu/live.livx/play
 #EXTINF:-1 tvg-id="KaraokeChannel.il" tvg-logo="https://www.karaoketv.co.il/images/logo.png" group-title="ישראל",Karaoke Channel
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/karaoke/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-id="Keshet12.il" tvg-logo="https://i.imgur.com/fY3eakc.png" group-title="ישראל",Keshet 12
+#EXTINF:-1 tvg-id="Channel12.il" tvg-logo="https://i.imgur.com/fY3eakc.png" group-title="ישראל",Keshet 12
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/keshet_12/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="KnessetChannel.il" tvg-logo="https://i.imgur.com/QXB1jv8.png" group-title="ישראל",Knesset Channel
@@ -190,7 +190,7 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/one_edge/live.livx/playlist
 #EXTINF:-1 tvg-id="PatefonaTV.il" tvg-logo="https://patefona.com/img/icon-512.png" group-title="ישראל",Patefona TV (720p)
 https://tv.patefona.com/tv/live.m3u8
 
-#EXTINF:-1 tvg-id="Pele.il" tvg-logo="https://pele.tv/wp-content/uploads/sites/10/2024/04/%D7%9C%D7%95%D7%92%D7%95-%D7%A4%D7%9C%D7%90-%D7%A2%D7%9D-%D7%A8%D7%A7%D7%A2-%D7%A9%D7%A7%D7%95%D7%A3-%D7%95%D7%A7%D7%95%D7%A0%D7%98%D7%95%D7%A8-%D7%9C%D7%91%D7%9F-2-1.png" group-title="ישראל",Pele
+#EXTINF:-1 tvg-id="wonder.il" tvg-logo="https://pele.tv/wp-content/uploads/sites/10/2024/04/%D7%9C%D7%95%D7%92%D7%95-%D7%A4%D7%9C%D7%90-%D7%A2%D7%9D-%D7%A8%D7%A7%D7%A2-%D7%A9%D7%A7%D7%95%D7%A3-%D7%95%D7%A7%D7%95%D7%A0%D7%98%D7%95%D7%A8-%D7%9C%D7%91%D7%9F-2-1.png" group-title="ישראל",Pele
 https://r.il.cdn-redge.media/livehls/oil/freetv/live/hop_pele/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-id="RealityChannel.il" tvg-logo="https://static.g-cdn.app/streams/yes-reality-channel-il-hd.png" group-title="ישראל",Reality Channel
